@@ -1,11 +1,55 @@
 Metadata-Version: 2.4
 Name: qraft
 Version: 0.1.0
-Summary: A customizable QR code generator.
+Summary: A customizable QR code generator built with Python.
+License-Expression: MIT
 Requires-Python: >=3.10
+Description-Content-Type: text/markdown
 Requires-Dist: qrcode[pil]>=8.0
 Requires-Dist: Pillow>=10.0
 Requires-Dist: typer>=0.12
 Requires-Dist: rich>=13.0
 Provides-Extra: dev
 Requires-Dist: pytest>=8.0; extra == "dev"
+
+# Qraft
+
+A customizable QR code generator built with Python.
+
+## Features
+
+- Generate QR codes from URLs and text.
+- Customize foreground and background colors.
+- Add logos to QR codes.
+- Choose different QR module styles.
+- Configure error correction levels.
+- Interactive CLI.
+- Export QR codes as PNG images.
+
+## Installation
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd qraft
+
+python -m venv .venv
+pip install -e ".[dev]"
+```
+
+## Usage
+
+```bash
+qraft create "https://github.com"
+qraft interactive
+```
+
+## Technologies
+- Python
+- qrcode
+- Pillow
+- Typer
+- Rich
+- Pytest
+
+## License
+MIT

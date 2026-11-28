@@ -4,7 +4,6 @@ src/qraft/__init__.py
 src/qraft/cli.py
 src/qraft/generator.py
 src/qraft/main.py
-src/qraft/styling.py
 src/qraft.egg-info/PKG-INFO
 src/qraft.egg-info/SOURCES.txt
 src/qraft.egg-info/dependency_links.txt
