@@ -1,9 +1,8 @@
-import typer
-
 from pathlib import Path
+
+import typer
 from rich.console import Console
 from rich.panel import Panel
-from rich import print
 
 from qraft.generator import generate_qr
 

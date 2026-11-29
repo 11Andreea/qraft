@@ -1,23 +1,20 @@
-import qrcode
-
 from pathlib import Path
-from PIL import Image, ImageColor
 
+import qrcode
+from PIL import Image, ImageColor
 from qrcode.constants import (
+    ERROR_CORRECT_H,
     ERROR_CORRECT_L,
     ERROR_CORRECT_M,
     ERROR_CORRECT_Q,
-    ERROR_CORRECT_H,
 )
-
 from qrcode.image.styledpil import StyledPilImage
 from qrcode.image.styles.colormasks import SolidFillColorMask
 from qrcode.image.styles.moduledrawers import (
-    SquareModuleDrawer,
-    RoundedModuleDrawer,
     CircleModuleDrawer,
+    RoundedModuleDrawer,
+    SquareModuleDrawer,
 )
-
 
 ERROR_LEVELS = {
     "L": ERROR_CORRECT_L,

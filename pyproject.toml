@@ -23,4 +23,17 @@ qraft = "qraft.main:app"
 where = ["src"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0"]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.14"
+]
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+    "E",  # Erori de stil
+    "F",  # Erori detectate de Pyflakes
+    "I"   # Organizarea importurilor
+]
