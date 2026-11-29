@@ -1,4 +1,5 @@
 from pathlib import Path
+import pytest
 
 from PIL import Image
 
@@ -41,12 +42,10 @@ def test_generate_custom_qr(tmp_path):
 def test_empty_input(tmp_path):
     output = tmp_path / "empty.png"
 
-    try:
+    with pytest.raises(ValueError):
         generate_qr(
             data="",
             output=str(output),
         )
-        assert False, "Expected ValueError"
 
-    except ValueError:
-        assert not output.exists()
+    assert not output.exists()
